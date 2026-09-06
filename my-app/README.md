@@ -12,6 +12,11 @@ The live, deployed site can be viewed here: https://astraspire.github.io
 - **Education** - The SNHU Associate of Science degree certificate plus the SAE Diploma of Audio Technology.
 - **AI Systems** - Notes on agentic-workflow design, prompt engineering, and a custom Python runtime identity filter that personalizes an AI system's behavior over time.
 
-## About This Repo
+## Contact
 
-If you'd like to connect, reach out through LinkedIn or email - links are available directly on the site.
+If you'd like to connect, reach out through LinkedIn or email (also available via directly on the website):
+
+email:
+danny-fetter@outlook.com
+LinkedIn:
+https://linkedin.com/in/danny-fetter
