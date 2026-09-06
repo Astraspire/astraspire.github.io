@@ -87,8 +87,8 @@ function AstroBeatLabContainer() {
       </div>
       <div className="astroContainerItemList">
         <ul>
-          <li>•	Parsed extensive Horizon Worlds documentation using AI‑assisted research, then implemented the core TypeScript logic independently.</li>
-          <li>•	Built a real‑time, beat‑synchronized 25‑pad loop system with live control logic and state management.</li>
+          <li>•	Parsed extensive Horizon Worlds documentation using AI-assisted research, then implemented the core TypeScript logic independently.</li>
+          <li>•	Built a real-time, beat-synchronized 25-pad loop system with live control logic and state management.</li>
           <li>•	Designed multiplayer network interactions, an inventory system and user interface for immersive collaboration.</li>
           <li>•	Managed full development lifecycle: task planning, scripting, testing, and deployment.</li>
           <li>•	Published and maintained live world on Meta Horizon (web/VR/mobile).</li>
@@ -129,7 +129,7 @@ function EPKContainer() {
 function MemoryControllerContainer() {
   return (
     <div className="epkProjectContainer">
-      <div className="epkProjectContainerItem"><h3>AI Memory Controller — Local Open WebUI Memory System (Python)</h3></div>
+      <div className="epkProjectContainerItem"><h3>AI Memory Controller - Local Open WebUI Memory System (Python)</h3></div>
       <div className="epkContainerSubItem1">
         <a href="https://github.com/Astraspire/memory_tool_owui"
         style={{ textDecoration: "underline" }}
@@ -146,7 +146,7 @@ function MemoryControllerContainer() {
       </div>
       <div className="epkContainerItemList">
         <ul>
-          <li>• Built a custom memory tool using vector similarity (cosine/Jaccard) retrieval to autonomously audit, rank, and recall prior context, then inject refined context into system prompts — a functional retrieval-augmented generation (RAG) workflow.</li>
+          <li>• Built a custom memory tool using vector similarity (cosine/Jaccard) retrieval to autonomously audit, rank, and recall prior context, then inject refined context into system prompts, a functional retrieval-augmented generation (RAG) workflow.</li>
           <li>• Designed a custom user-document injection pipeline for Open WebUI that automates daily context personalization via scheduled prompt loops.</li>
           <li>• Orchestrated the full AI workflow: defined requirements, coordinated model implementation, then read and verified generated code until it was understood.</li>
         </ul>
@@ -158,7 +158,7 @@ function MemoryControllerContainer() {
 function LetsMathContainer() {
   return (
     <div className="epkProjectContainer">
-      <div className="epkProjectContainerItem"><h3>LetsMath Study Buddy — Self-Contained Study Web App (Python)</h3></div>
+      <div className="epkProjectContainerItem"><h3>LetsMath Study Buddy - Self-Contained Study Web App (Python)</h3></div>
       <div className="epkContainerSubItem1">
         <a href="https://github.com/Astraspire/LetsMath_StudyBuddy"
         style={{ textDecoration: "underline" }}
@@ -168,7 +168,7 @@ function LetsMathContainer() {
       </div>
       <div className="epkContainerItemList">
         <ul>
-          <li>• Built a free, self-contained web app for studying pre-calc and calculus fundamentals with flashcards and quizzes — first AI-assisted build using a cloud coding assistant (Claude via Perplexity).</li>
+          <li>• Built a free, self-contained web app for studying pre-calc and calculus fundamentals with flashcards and quizzes, the first AI-assisted build using a cloud coding assistant (Claude via Perplexity).</li>
           <li>• Learned structured prompting, documentation, and verification workflows; used a second AI to verify outputs before turning them into study materials.</li>
         </ul>
       </div>
@@ -179,7 +179,7 @@ function LetsMathContainer() {
 function YGOContainer() {
   return (
     <div className="epkProjectContainer">
-      <div className="epkProjectContainerItem"><h3>YGO Life Point Tracker — Two-Player Web App (Python)</h3></div>
+      <div className="epkProjectContainerItem"><h3>YGO Life Point Tracker - Two-Player Web App (Python)</h3></div>
       <div className="epkContainerSubItem1">
         <a href="https://github.com/Astraspire/YGO_LP"
         style={{ textDecoration: "underline" }}
@@ -189,7 +189,7 @@ function YGOContainer() {
       </div>
       <div className="epkContainerItemList">
         <ul>
-          <li>• Built a two-player life-point tracker for Yu-Gi-Oh as a self-contained web application — first LOCAL AI project (Gemma 4E4B via Cline on VS Code).</li>
+          <li>• Built a two-player life-point tracker for Yu-Gi-Oh as a self-contained web application, the first LOCAL AI project (Gemma 4E4B via Cline on VS Code).</li>
           <li>• Orchestrated implementation, then read and verified generated code until it was understood.</li>
         </ul>
       </div>
@@ -237,13 +237,13 @@ function EducationContainer() {
     <div className="educationContainer">
       <div className="eduASDegreeContainerItem">
         <h3>
-          Associate of Science — Computer Science, SNHU
+          Associate of Science - Computer Science, SNHU
         </h3>
         <p>
           <img src={asDegreeImg} alt="SNHU Associate of Science degree certificate" />
         </p>
         <div className="eduASDegreeNote">
-          Achieved 2026 · Honors — now pursuing a B.S. in Computer Science at SNHU (expected 2027).
+          Achieved 2026 with Honors; now pursuing a B.S. in Computer Science at SNHU (expected 2027).
         </div>
       </div>
       <div className="eduSAEContainerItem">
@@ -270,7 +270,7 @@ function AISystemsContainer() {
         <h3>Identity Engineering & Runtime Filter</h3>
         <ul>
           <li>Built a self-hosted local AI instance whose system prompt is personalized automatically based on chat history and stored memories.</li>
-          <li>Wrote a Python filter function that inserts "identity" notes directly into the system prompt at runtime — automated via scheduled prompt loops, no manual edits required.</li>
+          <li>Wrote a Python filter function that inserts "identity" notes directly into the system prompt at runtime, i.e., automated via scheduled prompt loops (no manual edits required).</li>
           <li>Through careful prompting, the model adjusts "personality" and "identity" pillars daily to improve output quality and personalization to the user.</li>
           <li>Not the core code piece, but a direct API-call coding experience plus a repeatable skill in shaping AI behavior through documentation and system-prompt structure.</li>
         </ul>
@@ -280,7 +280,7 @@ function AISystemsContainer() {
         <ul>
           <li>Treated calculus study like a repo: compiled open-source content, then had the model work through and test solutions and explanations over time.</li>
           <li>Designed a customized workflow that the model could adapt and track during tutoring sessions via documentation workflows I set up.</li>
-          <li>Not coding — an agentic-workflow design showcase demonstrating how local AI can be orchestrated for adaptive learning.</li>
+          <li>Not coding: an agentic-workflow design showcase demonstrating how local AI can be orchestrated for adaptive learning.</li>
         </ul>
       </div>
     </div>
@@ -423,11 +423,11 @@ function ThemeToggle() {
 }
 
 function App() {
-  const onOpenSummary = () => console.log("Summary selected — open summary tab");
-  const onOpenTechSkills = () => console.log("Technical Skills selected — fetch tech skills tab");
-  const onOpenProjects = () => console.log("Projects selected — load projects tab");
+  const onOpenSummary = () => console.log("Summary selected: open summary tab");
+  const onOpenTechSkills = () => console.log("Technical Skills selected: fetch tech skills tab");
+  const onOpenProjects = () => console.log("Projects selected: load projects tab");
   const onOpenEducation = () => console.log("Education selected - open education tab");
-  const onOpenAISystems = () => console.log("AI Systems selected — open AI systems tab");
+  const onOpenAISystems = () => console.log("AI Systems selected: open AI systems tab");
 
   const tabs = [
     { id: "summary", label: "Summary", onSelect: onOpenSummary, panel: <div>
@@ -438,7 +438,7 @@ function App() {
         </h2>
         <div className="summaryCard">
           <p>
-            Junior software engineer who holds an A.S. in Computer Science and is currently pursuing a B.S. (expected Dec 2027), with a demonstrated record of self-directed learning — President's List and Honor Roll recipient. Experienced building and integrating AI-powered applications and full-stack web products end-to-end: LLM API integration, retrieval-augmented generation, agent orchestration, and output verification. Comfortable writing and reading code in Python, TypeScript/JavaScript, Java, and C++. Has shipped a live VR music-creation platform on Meta Horizon, AI-assisted development projects, and client-facing web products. Brings discipline, determination, and a user-first mindset to building reliable, high-quality software.
+            Junior software engineer who holds an A.S. in Computer Science and is currently pursuing a B.S. (expected Dec 2027), with a demonstrated record of self-directed learning, President's List and Honor Roll recipient. Experienced building and integrating AI-powered applications and full-stack web products end-to-end: LLM API integration, retrieval-augmented generation, agent orchestration, and output verification. Comfortable writing and reading code in Python, TypeScript/JavaScript, Java, and C++. Has shipped a live VR music-creation platform on Meta Horizon, AI-assisted development projects, and client-facing web products. Brings discipline, determination, and a user-first mindset to building reliable, high-quality software.
           </p>
         </div>
     </div>
@@ -465,9 +465,9 @@ function App() {
           {/* Displays projects as an AI-progression timeline */}
           <TimelineCard
             title="AI Memory Controller"
-            dateRange="2025 – Present"
+            dateRange="2025 - Present"
             bullets={[
-              "Built a custom memory tool using vector similarity (cosine/Jaccard) retrieval to autonomously audit, rank, and recall prior context, then inject refined context into system prompts — a functional retrieval-augmented generation (RAG) workflow.",
+              "Built a custom memory tool using vector similarity (cosine/Jaccard) retrieval to autonomously audit, rank, and recall prior context, then inject refined context into system prompts, a functional retrieval-augmented generation (RAG) workflow.",
               "Designed a custom user-document injection pipeline for Open WebUI that automates daily context personalization via scheduled prompt loops.",
               "Orchestrated the full AI workflow: defined requirements, coordinated model implementation, then read and verified generated code until it was understood.",
             ]}
@@ -476,7 +476,7 @@ function App() {
           />
           <TimelineCard
             title="Astro Beat Lab"
-            dateRange="2025 – Present"
+            dateRange="2025 - Present"
             bullets={[
               "Parsed extensive Horizon Worlds documentation using AI-assisted research, then implemented the core TypeScript logic independently.",
               "Built a real-time, beat-synchronized 25-pad loop system with live control logic and state management.",
@@ -501,15 +501,15 @@ function App() {
             dateRange="2024"   /* PLAN-C Item 2: Danny confirmed early 2024 */
             bullets={[
               "Built a free, self-contained web app for studying pre-calc and calculus fundamentals with flashcards and quizzes.",
-              "Planned it and documented what I wanted, but the application itself was built by Perplexity — both the 'computer' variant and regular Perplexity did the actual building.",
+              "Planned it and documented what I wanted, but the application itself was built by Perplexity, since both the 'computer' variant and regular Perplexity did the actual building.",
               "Vibe-coded experiment to see what AI could do while making something useful for my own studies.",
             ]}
-            aiNotes="Vibe-coded experiment. I planned it and documented what I wanted, but the app itself was built by Perplexity (both the 'computer' variant and regular Perplexity). First AI-assisted build — mostly experimenting to see what AI could do."
+            aiNotes="Vibe-coded experiment. I planned it and documented what I wanted, but the app itself was built by Perplexity (both the 'computer' variant and regular Perplexity). First AI-assisted build, mostly experimenting to see what AI could do."
             repoUrl="https://github.com/Astraspire/LetsMath_StudyBuddy"
           />
           <TimelineCard
-            title="Freelance Work (2020 – 2023)"
-            dateRange="2020 – 2023"
+            title="Freelance Work (2020 - 2023)"
+            dateRange="2020 - 2023"
             bullets={[
               "Designed and delivered custom Electronic Press Kits (EPKs) for artist clients using HTML/CSS and lightweight JavaScript.",
               "Built and hosted my own freelance portfolio site (Langis Wolf Dev) advertising EPK design, game-audio engineering, and DJ services on AWS.",
@@ -544,7 +544,7 @@ function App() {
   return (  
       <>
       <div>
-        <img src={profilePic} className="profilePic" alt="Danny Fetter — Profile Picture" />
+        <img src={profilePic} className="profilePic" alt="Danny Fetter - Profile Picture" />
       </div>
       <h1>Danny Fetter</h1>
       <p className="tagline">Full-Stack Development • Edge-Driven AI Workflow</p>
