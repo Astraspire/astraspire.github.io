@@ -438,7 +438,7 @@ function App() {
         </h2>
         <div className="summaryCard">
           <p>
-            Junior software engineer who holds an A.S. in Computer Science and is currently pursuing a B.S. (expected Dec 2027), with a demonstrated record of self-directed learning — President's List and Honor Roll recipient. Experienced building and integrating AI-powered applications and full-stack web products end-to-end: LLM API integration, retrieval-augmented generation, agent orchestration, and output verification. Comfortable writing and reading code in Python, TypeScript/JavaScript, Java, and C++. Has shipped a live VR music-creation platform on Meta Horizon, AI-assisted development projects, and client-facing web products. Brings discipline, determination, and a user-first mindset to building reliable, high-quality software.
+            Junior software engineer who holds an A.S. in Computer Science and is currently pursuing a B.S. (expected Dec 2027), with a demonstrated record of self-directed learning; President's List and Honor Roll recipient. Experienced building and integrating AI-powered applications and full-stack web products end-to-end: LLM API integration, retrieval-augmented generation, agent orchestration, and output verification. Comfortable writing and reading code in Python, TypeScript/JavaScript, Java, and C++. Has shipped a live VR music-creation platform on Meta Horizon, AI-assisted development projects, and client-facing web products. Brings discipline, determination, and a user-first mindset to building reliable, high-quality software.
           </p>
         </div>
     </div>
