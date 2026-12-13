@@ -1,34 +1,31 @@
-# Danny Fetter - Portfolio & Resume
+# Danny Fetter — Portfolio Site
 
-## Live Site
+The source for my personal portfolio: an interactive map of my projects, coursework, and the timeline that connects them.
 
-The live, deployed site can be viewed here: https://astraspire.github.io
+**Live site:** https://astraspire.github.io
 
+## What's on the site
 
----
+- **The Map** — an interactive diagram where every project is a node in one timeline. Click a node for the full story, the status, and the links.
+- **The Plain List** — the same projects as a simple list, no map required.
+- **Resume downloads** — PDF and DOCX, served straight from the site.
 
+## Projects
 
+| Project | What it is | Links |
+|---|---|---|
+| **Vault University** | A local AI learning system I built on my own hardware: pick a topic and your AI agent becomes a structured tutor and professor. Long-term memory across topics, corrections logged, structure that builds on itself. Active, personal. | — |
+| **AstroBeatLab** | A rhythm game in Meta Horizon Worlds with a real-time, beat-synchronized 25-pad loop system, multiplayer network interactions, and an inventory system. Shipped 2025–2026; still playable. | [Play](https://horizon.meta.com/world/23950032601329826) · [GitHub](https://github.com/Astraspire/AstroBeatLab) |
+| **AI Memory Controller** | A memory-scoring tool for small local models (4B/9B): cosine and Jaccard similarity to audit, rank, and recall prior context. Coded with Perplexity; the scoring design is mine. Since superseded by built-in memory. | [GitHub](https://github.com/Astraspire/memory_tool_owui) |
+| **Freelance web work, 2020–2023** | Electronic press kits and small client sites, solo end to end: HTML/CSS, JavaScript, integrated audio playback, AWS deployment. | [EPK](https://github.com/Astraspire/EPK) · [LwDevWeb](https://github.com/Astraspire/LwDevWeb) |
+| **LetsMath Study Buddy** | A free study web app for pre-calc and calculus. I planned it; the app itself was built by Perplexity. My first AI-assisted build, 2024. | [GitHub](https://github.com/Astraspire/LetsMath_StudyBuddy) |
 
-## What's Inside
+## Education
 
-- **Summary** - A short overview of my background: an Associate of Science in Computer Science from SNHU (2026), currently pursuing the B.S., with a record of self-directed learning and hands-on experience building AI-powered, full-stack web products.
-- **Technical Skills** - Languages, frameworks, tools, and specialties including LLM API integration, retrieval-augmented generation, agent orchestration, prompt engineering, local LLMs, and cloud basics.
-- **Projects** - A timeline of my work presented as in a progressive story: from research-assisted builds to fully local-AI-driven projects, with links to each repository.
-- **Education** - The SNHU Associate of Science degree certificate plus the SAE Diploma of Audio Technology.
-- **AI Systems** - Notes on agentic-workflow design, prompt engineering, and a custom Python runtime identity filter that personalizes an AI system's behavior over time.
-
-
----
-
-
+- **A.S. Computer Science, SNHU** — 2026, with Honors. B.S. in progress, expected 2028. [Merit pages](https://meritpages.com/dfetter)
+- **Diploma of Audio Technology, SAE** — 2015.
 
 ## Contact
 
-If you'd like to connect, reach out through LinkedIn or email (also available via directly on the website):
-
-email:
-danny-fetter@outlook.com
-LinkedIn:
-https://linkedin.com/in/danny-fetter
-
----
+- Email: danny-fetter@outlook.com
+- [GitHub](https://github.com/Astraspire) · [LinkedIn](https://linkedin.com/in/danny-fetter) · [Handshake](https://app.joinhandshake.com/profiles/dfetter)
