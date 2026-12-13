@@ -1,14 +1,12 @@
 /* ============================================================
    Danny Fetter - unified map site - behavior
-   Vanilla JS. The page fully works without it (static SVG
-   coordinates + the plain list); this adds a lightweight force
-   layout, timeline-aware edge rendering, hover highlighting,
-   keyboard support, and the detail panel.
+   Vanilla JS. Force layout, timeline-aware edge rendering,
+   hover highlighting, keyboard support, and the detail panel.
    ============================================================ */
 (function () {
   "use strict";
 
-  // ---- node detail data (voice of record: approved README + resume, honestly framed) ----
+  // ---- node detail data ----
   var DETAILS = {
     companion: {
       kicker: "THE FULL STORY",
@@ -20,7 +18,7 @@
         "I tried hosted AI models first, and they gave me answers. The problem is that answers don't teach. Cramming gets you through a test; real understanding takes pattern, time, and structure. So I built Vault University: a local AI system that creates custom courses. You pick the topic, and your AI agent becomes a readily available tutor and professor - structured courses and topics for almost nothing. The point is a system that compounds what I've learned: long-term memory across every topic I study, corrections logged so they change how it works, and a structure that builds on itself.",
         "Running it taught me technically - SQL and database work in practice instead of on paper, backups after crashes, systems design. But the bigger lesson is thinking: I'm constantly paying attention to what the AI has in its context versus what I need to provide to give it the full picture. That skill sharpens how I think in general - tracking everything, problem-solving, seeing the scope. Working with it feels like mixing on a console while managing a Yu-Gi-Oh game and tracking my own thoughts, all at once - and that is exactly the kind of problem I want to solve. The whole path points one direction: giving people who don't always have access to education a solid way to help themselves learn, customized to them - the same drive underneath every project on this map."
       ],
-      meta: "This is the profile story - the person behind the map. For what Vault University actually is, open its own node.",
+      meta: "",
       links: [
         { label: "What Vault University is (open the system node)", open: "vaultu" }
       ]
@@ -36,7 +34,7 @@
         "Running it taught me technically - SQL and database work in practice instead of on paper, backups after crashes, systems design. But the bigger lesson is thinking: I'm constantly paying attention to what the AI has in its context versus what I need to provide to give it the full picture. That skill sharpens how I think in general - tracking everything, problem-solving, seeing the scope.",
         "The whole point points one direction: giving people who don't always have access to education a solid way to help themselves learn, customized to them. The goal is to roll it out so other people can run the same system on their own hardware - especially people who don't always have access to the tools to success."
       ],
-      meta: "Grew out of my SNHU CS coursework and the AstroBeatLab build; the memory tool node is its early context-engineering practice.\nTies to school: SQL, database work, and systems design learned in practice while building it.",
+      meta: "SQL, database work, and systems design learned in practice while building it.",
       links: [
         { label: "Email about this project", href: "mailto:danny-fetter@outlook.com" }
       ]
@@ -51,7 +49,7 @@
         "Coursework evidence: CS320 Test Automation and QA, Data Structures and Analysis, Systems Analysis and Design, Object-Oriented Design, Software Engineering, Operating Systems.",
         "Earlier: Diploma of Audio Technology from SAE, earned 2015 - the audio foundation the whole story starts from."
       ],
-      meta: "School, grouped and labeled as such. The coursework is the evidence beside the projects on this map.",
+      meta: "",
       links: [
         { label: "SNHU merits: the full awards list (meritpages.com)", href: "https://meritpages.com/dfetter" }
       ]
@@ -66,7 +64,7 @@
         "Built a real-time, beat-synchronized 25-pad loop system with live control logic and state management. Designed multiplayer network interactions, an inventory system, and UI for immersive collaboration.",
         "Managed the full development lifecycle: task planning, scripting, testing, and deployment. Published and maintained a live world on Meta Horizon. Horizon later moved to mobile-only, so the game sits where it is: it still plays fine, and turning it into a mobile game was never the point."
       ],
-      meta: "Ties to school: built while completing the A.S. in computer science.\nTies to work: the music-to-code path - the decade in audio taught me systems thinking by turning complexity into something people could just play.",
+      meta: "Built while completing the A.S. in computer science; the decade in audio taught me systems thinking by turning complexity into something people could just play.",
       links: [
         { label: "play it free (Meta Horizon)", href: "https://horizon.meta.com/world/23950032601329826" },
         { label: "github.com/Astraspire/AstroBeatLab", href: "https://github.com/Astraspire/AstroBeatLab" }
@@ -82,7 +80,7 @@
         "I coded it with Perplexity at the time, on a more limited system, and used it to power what I called the Sandman functions: nightly automated runs that reviewed saved memories and directives against past chat history and wrote entries of what went well, what went bad, and what was open to work on. A separate audit model then read those notes, and I injected them back as system prompt filters. It kept small models consistent in a way the built-in system didn't.",
         "The design goal was reach, not novelty: a memory layer low-parameter models can actually use, including people on older versions of Open WebUI. I've since transitioned to the newer built-in memory system; the tool stands as the piece I built for the models that struggled."
       ],
-      meta: "Honest framing: the scoring and audit design is mine; the coding was done with Perplexity, and everything else runs on Open WebUI infrastructure.\nTies to work: the Sandman audits were early context-engineering practice - the habit of reviewing and refining what the AI keeps in context carried into Vault University.",
+      meta: "The scoring and audit design is mine; the coding was done with Perplexity, and everything else runs on Open WebUI infrastructure.",
       links: [
         { label: "github.com/Astraspire/memory_tool_owui", href: "https://github.com/Astraspire/memory_tool_owui" }
       ]
@@ -97,7 +95,7 @@
         "What I'm looking for next is simple: work where I can build and ship things that help people. A project that needs a builder, a team that needs someone who finishes what they start, or a job where systems thinking is the point - any of those, the door is open.",
         "If something on this map lines up with what you need, reach out. I take corrections seriously, I'm calm under deadlines, and I don't leave things half-built."
       ],
-      meta: "This node exists because the map should end where a conversation starts.",
+      meta: "",
       links: [
         { label: "Email: danny-fetter@outlook.com", href: "mailto:danny-fetter@outlook.com" },
         { label: "github.com/Astraspire", href: "https://github.com/Astraspire" },
@@ -115,7 +113,7 @@
         "Responsive artist EPK and portfolio sites using HTML/CSS and lightweight JavaScript, with audio playback integrated and AWS cloud deployment and updates handled. That includes my own freelance portfolio site, Langis Wolf Dev, advertising EPK design, game-audio engineering, and DJ services.",
         "That work is what pushed me back to school. The unglamorous reps that led to the degree."
       ],
-      meta: "Ties to timeline: preceded school; the client work motivated enrolling at SNHU.",
+      meta: "",
       links: [
         { label: "github.com/Astraspire/EPK", href: "https://github.com/Astraspire/EPK" },
         { label: "github.com/Astraspire/LwDevWeb", href: "https://github.com/Astraspire/LwDevWeb" }
@@ -130,7 +128,7 @@
         "About a decade in music before the code: writing, producing, DJing, and mixing, mostly solo, plus touring the northeast. SAE's Diploma of Audio Technology (2015) is the formal piece of that world.",
         "Game audio came next, and it opened the door back to building: chasing it meant chasing the systems under the sound - the ones that take complexity and hand people simplicity. Those systems turned out to be old friends. I used to code on Neopets a lot as a kid and loved every minute of it; that early spark came back through the game audio work, and HTML coding became the path from there: EPK freelance work, then SNHU."
       ],
-      meta: "Ties to timeline: the first stretch of the main path - music, then game audio, then the HTML revival. Everything downstream grew out of this decade.",
+      meta: "",
       links: []
     },
 
@@ -142,7 +140,7 @@
         "A free, self-contained web app for studying pre-calc and calculus fundamentals, with flashcards and quizzes - the first seed of the idea that became Vault University: learning software built around my own topics.",
         "Honest framing: I planned it and documented what I wanted, but the application itself was built by Perplexity. It was my first AI-assisted build - an experiment to see what AI could do while making something useful for my own studies, and a first lesson in structured prompting and verification workflows."
       ],
-      meta: "Ties to timeline: a 2024 side study experiment, alongside school. It predates Vault University and showed what structured, topic-driven learning software could look like.",
+      meta: "",
       links: [
         { label: "github.com/Astraspire/LetsMath_StudyBuddy", href: "https://github.com/Astraspire/LetsMath_StudyBuddy" }
       ]
@@ -167,7 +165,7 @@
   var VB_W = 1200;
   var VB_H = 680;
 
-  // ---- physics config (plain vanilla, no library) ----
+  // ---- physics config ----
   // Per-tier radii: collision, containment, and edge anchoring all use these.
   var TIER_RADIUS = { spine: 62, primary: 52, secondary: 42, small: 30 };
   var LABEL_DROP  = { spine: 82, primary: 72, secondary: 62, small: 50 };
@@ -179,7 +177,7 @@
   var MAX_V       = 1.6;
   var AMBIENT_AMP  = 0.015; // gentle per-tick wander while idle
 
-  // ---- read static markup as the seed layout (also the no-JS layout) ----
+  // ---- read static markup as the seed layout ----
   var nodeEls = [];
   var state = {}; // id -> {x, y, vx, vy, r, seedX, seedY, el, tier}
 
