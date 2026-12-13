@@ -441,8 +441,9 @@
       }
       var a = el("a", link.label);
       a.href = link.href;
-      if (link.href.indexOf("http") === 0) {
-        a.rel = "noopener";
+      // Robust external-URL check: only http(s) schemes open a new tab.
+      if (/^https?:\/\//i.test(link.href)) {
+        a.rel = "noopener noreferrer";
         a.target = "_blank";
       }
       panelLinks.appendChild(a);

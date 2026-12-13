@@ -3,11 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'self'">
 <title>Danny Fetter - Project Map and Resume</title>
 <meta name="description" content="The interactive map of Danny Fetter's work: freelance EPK web years, SNHU coursework, AstroBeatLab, and local AI systems he builds himself. CS student with shipped projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Danny Fetter - Project Map and Resume">
+<meta property="og:description" content="The interactive map of Danny Fetter's work: freelance EPK web years, SNHU coursework, AstroBeatLab, and local AI systems he builds himself.">
+<meta property="og:url" content="https://astraspire.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="author" content="Danny Fetter">
+<link rel="canonical" href="https://astraspire.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@400;500;600&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" crossorigin="anonymous">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -18,7 +27,7 @@
   <nav class="header-nav" aria-label="Site">
     <a href="assets/dannyFetter-resume2026.pdf" download>Resume PDF</a>
     <a href="assets/dannyFetter-resume2026.docx" download>Resume DOCX</a>
-    <a href="https://github.com/Astraspire" rel="me">GitHub</a>
+    <a href="https://github.com/Astraspire">GitHub</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -218,25 +227,25 @@
       <li class="project-card">
         <h3>AstroBeatLab <span class="tag">2025-2026 - shipped</span></h3>
         <p>A rhythm game in Meta Horizon Worlds where players sequence music with their own hands. Built a real-time, beat-synchronized 25-pad loop system with live control logic and state management; designed multiplayer network interactions, an inventory system, and UI for collaboration; managed the full dev lifecycle from planning to deployment. Published and maintained a live world on Meta Horizon (web/VR/mobile). Horizon later moved to mobile-only, so the game sits where it is: a completed build that still plays.</p>
-        <p class="card-links"><a href="https://horizon.meta.com/world/23950032601329826" rel="noopener" target="_blank">play it free</a> | <a href="https://github.com/Astraspire/AstroBeatLab" rel="noopener">github.com/Astraspire/AstroBeatLab</a></p>
+        <p class="card-links"><a href="https://horizon.meta.com/world/23950032601329826" rel="noopener" target="_blank">play it free</a> | <a href="https://github.com/Astraspire/AstroBeatLab" rel="noopener" target="_blank">github.com/Astraspire/AstroBeatLab</a></p>
       </li>
 
       <li class="project-card">
         <h3>AI Memory Controller <span class="tag">2025-present - personal</span></h3>
         <p>A custom memory tool for small local models. On limited hardware - 4B and 9B parameter models - the built-in memory in my version of Open WebUI was overcomplicated, and they struggled to save memory consistently. So I designed a simpler scoring system: vector similarity (cosine and Jaccard scores) to audit, rank, and recall prior context and inject it into prompts. The coding was done with Perplexity; the rest runs on Open WebUI's infrastructure. It powered nightly audit runs that reviewed saved memories and directives against chat history and fed the notes back as system prompt filters.</p>
-        <p class="card-links"><a href="https://github.com/Astraspire/memory_tool_owui" rel="noopener">github.com/Astraspire/memory_tool_owui</a></p>
+        <p class="card-links"><a href="https://github.com/Astraspire/memory_tool_owui" rel="noopener" target="_blank">github.com/Astraspire/memory_tool_owui</a></p>
       </li>
 
       <li class="project-card">
         <h3>Freelance web work, 2020-2023 <span class="tag">complete - client history</span></h3>
         <p>Electronic press kits and small client sites, solo, start to finish: responsive artist EPKs built with HTML/CSS and lightweight JavaScript, audio playback integrated, and AWS deployment and updates handled. Includes my own freelance portfolio site, Langis Wolf Dev, advertising EPK design, game-audio engineering, and DJ services. Real client history, honestly sized. This work is what pushed me back to school.</p>
-        <p class="card-links"><a href="https://github.com/Astraspire/EPK" rel="noopener">EPK</a> | <a href="https://github.com/Astraspire/LwDevWeb" rel="noopener">LwDevWeb</a></p>
+        <p class="card-links"><a href="https://github.com/Astraspire/EPK" rel="noopener" target="_blank">EPK</a> | <a href="https://github.com/Astraspire/LwDevWeb" rel="noopener" target="_blank">LwDevWeb</a></p>
       </li>
 
       <li class="project-card card-coursework">
         <h3>SNHU coursework and degree <span class="tag">coursework</span></h3>
         <p>A.S. in Computer Science, achieved 2026 with Honors; B.S. in progress, expected 2028. President's List Fall 2024, Honor Roll 2024-2026. Coursework evidence: CS320 Test Automation and QA, Data Structures and Analysis, and Systems Analysis and Design. Earlier: SAE Diploma of Audio Technology, 2015.</p>
-        <p class="card-links"><a href="https://meritpages.com/dfetter" rel="noopener">SNHU merits (full awards list)</a> | Open the node: <button type="button" class="node-link" data-open="school">coursework detail</button></p>
+        <p class="card-links"><a href="https://meritpages.com/dfetter" rel="noopener" target="_blank">SNHU merits (full awards list)</a> | Open the node: <button type="button" class="node-link" data-open="school">coursework detail</button></p>
       </li>
 
       <li class="project-card card-quiet">
@@ -248,7 +257,7 @@
       <li class="project-card card-quiet card-last">
         <h3>LetsMath Study Buddy <span class="tag">2024 - AI experiment</span></h3>
         <p>A free, self-contained web app for pre-calc and calculus study, with flashcards and quizzes. Honest framing: I planned it and documented what I wanted, but the app itself was built by Perplexity. My first AI-assisted build, and a low-key experiment to see what AI could do.</p>
-        <p class="card-links"><a href="https://github.com/Astraspire/LetsMath_StudyBuddy" rel="noopener">github.com/Astraspire/LetsMath_StudyBuddy</a></p>
+        <p class="card-links"><a href="https://github.com/Astraspire/LetsMath_StudyBuddy" rel="noopener" target="_blank">github.com/Astraspire/LetsMath_StudyBuddy</a></p>
       </li>
     </ol>
   </section>
@@ -273,9 +282,9 @@
   <p>Every project on this map runs on that one drive. I built Vault University for myself first. The goal is to roll it out so other people can run the same learning system on their own hardware, for free, without renting it back - and especially for people who don't always have access to the tools to success: a solid way to maintain control of oneself in the ever expanding web of complexity we all call life.</p>
   <p class="footer-contact">Contact: <a href="mailto:danny-fetter@outlook.com">danny-fetter@outlook.com</a></p>
   <p class="footer-links">
-    <a href="https://linkedin.com/in/danny-fetter" rel="me" target="_blank">LinkedIn</a> |
-    <a href="https://app.joinhandshake.com/profiles/dfetter" rel="me" target="_blank">Handshake</a> |
-    <a href="https://github.com/Astraspire" rel="me">github.com/Astraspire</a> |
+    <a href="https://linkedin.com/in/danny-fetter" rel="noopener" target="_blank">LinkedIn</a> |
+    <a href="https://app.joinhandshake.com/profiles/dfetter" rel="noopener" target="_blank">Handshake</a> |
+    <a href="https://github.com/Astraspire" rel="noopener" target="_blank">github.com/Astraspire</a> |
     <a href="assets/dannyFetter-resume2026.pdf" download>Resume PDF</a> |
     <a href="assets/dannyFetter-resume2026.docx" download>Resume DOCX</a>
   </p>
