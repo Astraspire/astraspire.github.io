@@ -27,7 +27,7 @@
     vaultu: {
       kicker: "THE LEARNING SYSTEM",
       title: "Vault University",
-      status: "Status: active, personal, running on my own hardware since January.",
+      status: "Status: active, personal, running on my own hardware since January 2026.",
       body: [
         "Vault University is a local AI learning system that creates custom courses. You pick the topic, and your AI agent becomes a readily available tutor and professor - structured courses and topics for almost nothing. I tried hosted AI models first, and they gave me answers. The problem is that answers don't teach: cramming gets you through a test, real understanding takes pattern, time, and structure.",
         "The point is a system that compounds what I've learned: long-term memory across every topic I study, corrections logged so they change how it works, and a structure that builds on itself. It runs entirely on my own hardware, for free, without renting it back.",
