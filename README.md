@@ -14,7 +14,7 @@ The source for my personal portfolio: an interactive map of my projects, coursew
 
 | Project | What it is | Links |
 |---|---|---|
-| **Vault University** | A local AI learning system I built on my own hardware: pick a topic and your AI agent becomes a structured tutor and professor. Long-term memory across topics, corrections logged, structure that builds on itself. Active, personal. | — |
+| **Vault University** | A local AI learning system I built on my own hardware: pick a topic and your AI agent becomes a structured tutor and professor. Long-term memory across topics, corrections logged, structure that builds on itself. Active, personal. | [GitHub](https://github.com/Astraspire/vault-university) |
 | **AstroBeatLab** | A rhythm game in Meta Horizon Worlds with a real-time, beat-synchronized 25-pad loop system, multiplayer network interactions, and an inventory system. Shipped 2025–2026; still playable. | [Play](https://horizon.meta.com/world/23950032601329826) · [GitHub](https://github.com/Astraspire/AstroBeatLab) |
 | **AI Memory Controller** | A memory-scoring tool for small local models (4B/9B): cosine and Jaccard similarity to audit, rank, and recall prior context. Coded with Perplexity; the scoring design is mine. Since superseded by built-in memory. | [GitHub](https://github.com/Astraspire/memory_tool_owui) |
 | **Freelance web work, 2020–2023** | Electronic press kits and small client sites, solo end to end: HTML/CSS, JavaScript, integrated audio playback, AWS deployment. | [EPK](https://github.com/Astraspire/EPK) · [LwDevWeb](https://github.com/Astraspire/LwDevWeb) |

@@ -36,6 +36,7 @@
       ],
       meta: "SQL, database work, and systems design learned in practice while building it.",
       links: [
+        { label: "github.com/Astraspire/vault-university", href: "https://github.com/Astraspire/vault-university" },
         { label: "Email about this project", href: "mailto:danny-fetter@outlook.com" }
       ]
     },
