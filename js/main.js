@@ -160,6 +160,7 @@
   var panelLinks = document.getElementById("panel-links");
   var panelClose = document.getElementById("panel-close");
   var lastTrigger = null;
+  var panelOpenedAt = 0; // timestamp of the last panel open; guards against a click-away dismissing the panel it just opened
 
   if (!map || !panel) return;
 
@@ -436,7 +437,7 @@
         var btn = el("button", link.label);
         btn.type = "button";
         btn.className = "node-link";
-        btn.addEventListener("click", function () { openPanel(link.open, btn); });
+        btn.addEventListener("click", function (ev) { ev.stopPropagation(); openPanel(link.open, btn); });
         panelLinks.appendChild(btn);
         return;
       }
@@ -463,6 +464,7 @@
       n.classList.toggle("active", n.getAttribute("data-node") === id);
     });
     highlight(id);
+    panelOpenedAt = Date.now();
   }
 
   function closePanel() {
@@ -479,7 +481,7 @@
   // ---- wiring: map nodes ----
   nodeEls.forEach(function (n) {
     var id = n.getAttribute("data-node");
-    n.addEventListener("click", function () { openPanel(id, n); });
+    n.addEventListener("click", function (ev) { ev.stopPropagation(); openPanel(id, n); });
     n.addEventListener("keydown", function (ev) {
       if (ev.key === "Enter" || ev.key === " " || ev.key === "Spacebar") {
         ev.preventDefault();
@@ -494,7 +496,7 @@
 
   // ---- wiring: any button that opens a panel (project list, origin corner) ----
   document.querySelectorAll(".node-link[data-open]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
+    btn.addEventListener("click", function (ev) { ev.stopPropagation();
       var id = btn.getAttribute("data-open");
       var nodeEl = map.querySelector('.node[data-node="' + id + '"]');
       openPanel(id, nodeEl || btn);
@@ -502,6 +504,15 @@
   });
 
   panelClose.addEventListener("click", closePanel);
+
+  // Click-away-to-dismiss: clicking anywhere outside the open panel (map,
+  // page background, anything not the reading pane) closes it, same as Esc.
+  document.addEventListener("click", function (ev) {
+    if (!panel.classList.contains("open")) return;
+    if (panel.contains(ev.target)) return;
+    if (Date.now() - panelOpenedAt < 300) return; // a just-opened panel is never dismissed by its own opening click
+    closePanel();
+  });
 
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "Escape" && panel.classList.contains("open")) closePanel();
